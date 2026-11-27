@@ -1,1 +1,1 @@
-{"extracteval_tests":19,"tokenlens_models":"16+","tokenlens_tests":46,"tokenlens_version":"0.2.0"}
+{"churnsignal_tests":7,"codereviewbot_tests":11,"datadrift_tests":10,"emailpilot_tests":10,"extracteval_tests":24,"meetingscribe_tests":11,"newsdigest_tests":9,"promptvault_tests":9,"supportsage_tests":8,"tokenlens_models":"16","tokenlens_tests":56,"tokenlens_version":"0.2.0","video_summarizer_tests":24}

@@ -1,7 +1,7 @@
 ![Sharat Chandra Sai Boddu — AI Engineer](hero.svg)
 
 <!-- stats:start -->
-**65** tests passing · **16+** models priced · tokenlens **v0.2.0** · **1** upstream OSS contribution
+**179** tests passing · **16** models priced · tokenlens **v0.2.0** · **1** upstream OSS contribution
 <!-- stats:end -->
 
 ## Built
@@ -21,6 +21,38 @@ Upload a video, get a written summary and key points. Whisper turns speech into 
 ### [career-compass](https://github.com/sharatchandrasai999-sketch/career-compass)
 
 A live job radar for AI, data, and software roles. It pulls real postings from company career boards and screens them for visa and sponsorship wording. No signup, no server — [try it live](https://sharatchandrasai999-sketch.github.io/career-compass/).
+
+### [promptvault](https://github.com/sharatchandrasai999-sketch/promptvault)
+
+Save different versions of a prompt and A/B test them on the same test set, with real measured time.
+
+### [meetingscribe](https://github.com/sharatchandrasai999-sketch/meetingscribe)
+
+Paste a meeting transcript, get back a short summary plus action items with who owns each one and the due date.
+
+### [supportsage](https://github.com/sharatchandrasai999-sketch/supportsage)
+
+Reads support tickets, sorts them by type and priority, and writes a draft reply for each one.
+
+### [datadrift](https://github.com/sharatchandrasai999-sketch/datadrift)
+
+Compares two CSV files and reports what changed: new or missing columns, changed data types, and numbers that shifted too much.
+
+### [codereviewbot](https://github.com/sharatchandrasai999-sketch/codereviewbot)
+
+Reads a code diff and writes a markdown review. It flags TODOs, hardcoded secrets, long functions, missing error handling, and debug code left behind.
+
+### [newsdigest](https://github.com/sharatchandrasai999-sketch/newsdigest)
+
+Pulls news from RSS feeds, removes duplicate stories, writes short summaries, and groups them by topic into a daily digest.
+
+### [churnsignal](https://github.com/sharatchandrasai999-sketch/churnsignal)
+
+Predicts which customers are likely to leave, using a real machine learning model.
+
+### [emailpilot](https://github.com/sharatchandrasai999-sketch/emailpilot)
+
+Sorts emails into urgent, important, FYI, and spam, puts urgent first, and drafts short replies for the urgent ones only.
 
 ## Upstream
 

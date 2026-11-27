@@ -53,7 +53,13 @@ def stats_section():
     except Exception:
         return ""
     bits = []
-    tests = int(data.get("tokenlens_tests", 0)) + int(data.get("extracteval_tests", 0))
+    test_keys = [
+        "tokenlens_tests", "extracteval_tests", "video_summarizer_tests",
+        "promptvault_tests", "meetingscribe_tests", "supportsage_tests",
+        "datadrift_tests", "codereviewbot_tests", "newsdigest_tests",
+        "churnsignal_tests", "emailpilot_tests",
+    ]
+    tests = sum(int(data.get(k, 0)) for k in test_keys)
     if tests:
         bits.append(f"**{tests}** tests passing")
     if data.get("tokenlens_models"):
